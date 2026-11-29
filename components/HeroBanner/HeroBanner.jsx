@@ -36,7 +36,10 @@ const HeroBanner = () => {
               <span>from verified Practo patients</span>
             </div>
             <p className="tr-hero-clinic">
-              <strong>Navkar Clinic</strong> · Sector 63, Gurugram
+              <a href={doctor.clinicWebsite} target="_blank" rel="noopener noreferrer">
+                <strong>Navkar Clinic</strong>
+              </a>{" "}
+              · Sector 63, Gurugram
             </p>
           </div>
 

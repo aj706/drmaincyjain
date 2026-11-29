@@ -45,6 +45,11 @@ const Footer = () => {
           </div>
           <div className="col-lg-4">
             <h5 className="footer-heading">Contact</h5>
+            <p className="footer-text small mb-2">
+              <a href={doctor.clinicWebsite} target="_blank" rel="noopener noreferrer">
+                {doctor.hospital}
+              </a>
+            </p>
             <p className="footer-text small mb-2">{doctor.address}</p>
             <p className="footer-text">
               <a href={`tel:${doctor.phoneTel}`}>{doctor.phoneDisplay}</a>

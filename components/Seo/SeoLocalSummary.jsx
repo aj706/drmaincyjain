@@ -11,7 +11,10 @@ const SeoLocalSummary = () => (
       </h2>
       <p className="tr-seo-local-text">
         {doctor.name} is an experienced {doctor.title.toLowerCase()} consulting at{" "}
-        {doctor.hospital}, {doctor.address}. Families across Gurugram choose Dr Maincy for
+        <a href={doctor.clinicWebsite} target="_blank" rel="noopener noreferrer">
+          {doctor.hospital}
+        </a>
+        , {doctor.address}. Families across Gurugram choose Dr Maincy for
         pregnancy care, normal and painless delivery, high-risk obstetrics, PCOS, infertility
         counselling, and laparoscopic gynaecological surgery. Visiting consultant privileges
         include Cloudnine Hospital, Motherhood Hospital, and Max Hospital, Gurugram.

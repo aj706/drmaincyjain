@@ -32,7 +32,11 @@ export default function TreatmentsIndexPage() {
           <p className="tr-eyebrow">Treatments &amp; Services</p>
           <h1>Gynaecology &amp; obstetrics care in Gurugram</h1>
           <p className="tr-section-lead">
-            {doctor.name} offers comprehensive women&apos;s healthcare at {doctor.hospitalShort}.
+            {doctor.name} offers comprehensive women&apos;s healthcare at{" "}
+            <a href={doctor.clinicWebsite} target="_blank" rel="noopener noreferrer">
+              {doctor.hospitalShort}
+            </a>
+            .
             Explore services below or{" "}
             <Link href="/#appoinment">book an appointment</Link>.
           </p>

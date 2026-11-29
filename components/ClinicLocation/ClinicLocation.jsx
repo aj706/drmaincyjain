@@ -16,8 +16,12 @@ const ClinicLocation = () => {
               <h2>Clinic &amp; Location</h2>
               <div className="divider mx-auto my-4"></div>
               <p>
-                Consult {doctor.name} at Navkar Clinic, Paras Trinity, Sector 63 — with visiting
-                consultant privileges at Cloudnine, Motherhood, and Max Hospital, Gurugram.
+                Consult {doctor.name} at{" "}
+                <a href={doctor.clinicWebsite} target="_blank" rel="noopener noreferrer">
+                  Navkar Clinic
+                </a>
+                , Paras Trinity, Sector 63 — with visiting consultant privileges at Cloudnine,
+                Motherhood, and Max Hospital, Gurugram.
               </p>
             </div>
           </div>
@@ -28,7 +32,15 @@ const ClinicLocation = () => {
             <div key={clinic.name} className="col-lg-6 col-xl-3 mb-4">
               <div className="clinic-card h-100">
                 <span className="clinic-tag">{clinic.tag}</span>
-                <h4>{clinic.name}</h4>
+                <h4>
+                  {clinic.website ? (
+                    <a href={clinic.website} target="_blank" rel="noopener noreferrer">
+                      {clinic.name}
+                    </a>
+                  ) : (
+                    clinic.name
+                  )}
+                </h4>
                 <p className="clinic-address">
                   <i className="icofont icofont-location-pin mr-2"></i>
                   {clinic.address}

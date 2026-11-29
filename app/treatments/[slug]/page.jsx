@@ -73,7 +73,10 @@ export default function TreatmentPage({ params }) {
             </ul>
             <p className="tr-treatment-meta">
               Consult <strong>{doctor.name}</strong>, {doctor.title}, at{" "}
-              {doctor.hospital}, {doctor.address}. Call{" "}
+              <a href={doctor.clinicWebsite} target="_blank" rel="noopener noreferrer">
+                {doctor.hospital}
+              </a>
+              , {doctor.address}. Call{" "}
               <a href={`tel:${doctor.phoneTel}`}>{doctor.phoneDisplay}</a> or{" "}
               <Link href="/#appoinment">request an appointment online</Link>.
             </p>
@@ -81,7 +84,12 @@ export default function TreatmentPage({ params }) {
           <div className="col-lg-4">
             <aside className="tr-treatment-aside">
               <h2 className="h5">Book a consultation</h2>
-              <p>Navkar Clinic · Paras Trinity · Sector 63 · Gurugram</p>
+              <p>
+                <a href={doctor.clinicWebsite} target="_blank" rel="noopener noreferrer">
+                  Navkar Clinic
+                </a>{" "}
+                · Paras Trinity · Sector 63 · Gurugram
+              </p>
               <a href={`tel:${doctor.phoneTel}`} className="tr-btn tr-btn-primary btn-block mb-2">
                 Call {doctor.phoneDisplay}
               </a>
